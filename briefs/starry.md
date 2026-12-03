@@ -4,7 +4,7 @@ Read AGENT_BRIEF.md first: its tools, rules and final report all apply. Only the
 
 ## Sign in (test account, no email)
 On the sign-in screen tap **Developer sign-in** at the bottom, then fill in:
-- Server URL: ``
+- Server URL: `https://test.starryorb.org`
 - Test token: `at_78e86dde392735b52367fbec811cba067bddfe9b5db2cec7`
 Tap **Sign in with test token**. Never use email, Google or Apple sign-in. This is a throwaway test account.
 
